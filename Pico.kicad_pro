@@ -3,6 +3,8 @@
     "3dviewports": [],
     "design_settings": {
       "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
         "apply_defaults_to_fp_fields": false,
         "apply_defaults_to_fp_shapes": false,
         "apply_defaults_to_fp_text": false,
@@ -37,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 0.0,
+          "height": 0.4,
+          "width": 1.475
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -48,7 +50,23 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -60,23 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|26445000|67535000|a9785f6c-a950-4d9f-90ac-86b4ed5226d1|fa7494fc-fb2f-4137-b986-a6cc7a2222a1",
-          ""
-        ],
-        [
           "courtyards_overlap|58210200|88644200|5a1938c9-a49b-4b0d-b2b7-52b28f61434c|ac65e720-d759-4239-9976-d299db1a7740",
-          ""
-        ],
-        [
-          "courtyards_overlap|59915000|67535000|0ef10293-5ba0-415d-aa74-ed4bb7316696|9a59f309-80ad-4ba9-a7d5-ad20d5e9cba9",
-          ""
-        ],
-        [
-          "courtyards_overlap|62005000|67535000|21e9d9ba-a3ee-4326-a675-ea861ae62d31|9a59f309-80ad-4ba9-a7d5-ad20d5e9cba9",
-          ""
-        ],
-        [
-          "courtyards_overlap|64995000|67535000|21e9d9ba-a3ee-4326-a675-ea861ae62d31|ad64c0f1-0cb6-4ff8-b0b8-8712100d67d0",
           ""
         ],
         [
@@ -158,6 +160,7 @@
         "extra_footprint": "warning",
         "footprint": "error",
         "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
@@ -175,6 +178,7 @@
         "mirrored_text_on_front_layer": "warning",
         "missing_courtyard": "ignore",
         "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "ignore",
@@ -194,9 +198,12 @@
         "too_many_vias": "error",
         "track_angle": "error",
         "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",

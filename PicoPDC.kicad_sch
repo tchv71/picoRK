@@ -31310,7 +31310,7 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 107.95) (xy 283.21 107.95)
+			(xy 276.86 107.95) (xy 287.02 107.95)
 		)
 		(stroke
 			(width 0)
@@ -31949,7 +31949,7 @@
 		)
 		(uuid "0adcdc42-d973-42c9-8c02-639a36885527")
 	)
-	(label "~{RES}"
+	(label "~{RESET}"
 		(at 62.23 173.99 0)
 		(effects
 			(font
@@ -32599,7 +32599,7 @@
 		)
 		(uuid "4a861a3b-7cbc-496b-b0a3-51e30f05829a")
 	)
-	(label "~{RES}"
+	(label "~{RESET}"
 		(at 200.66 22.86 0)
 		(effects
 			(font
@@ -32779,7 +32779,7 @@
 		)
 		(uuid "64fff8fa-30f7-4241-9447-2201870decf9")
 	)
-	(label "~{INT2}/HLDA"
+	(label "~{INT2}{slash}HLDA"
 		(at 104.14 160.02 0)
 		(effects
 			(font
@@ -33479,7 +33479,7 @@
 		)
 		(uuid "a8d8e333-766f-42d0-82a6-08796fbdf516")
 	)
-	(label "~{RES}"
+	(label "~{RESET}"
 		(at 106.68 71.12 0)
 		(effects
 			(font
@@ -33529,7 +33529,7 @@
 		)
 		(uuid "abef9ee3-afb2-4577-a54d-33ee27983ef2")
 	)
-	(label "~{RES}"
+	(label "~{RESET}"
 		(at 104.14 157.48 0)
 		(effects
 			(font
@@ -33649,8 +33649,8 @@
 		)
 		(uuid "b805e5f3-eb22-480e-ab4a-fbb7577583e2")
 	)
-	(label "HLDA"
-		(at 283.21 107.95 180)
+	(label "~{INT2}{slash}HLDA"
+		(at 287.02 107.95 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -34089,7 +34089,7 @@
 		)
 		(uuid "ec9ab50b-72dc-4bb8-add2-82973bcfb8a8")
 	)
-	(label "{D[0..7] CD[0..7] MODE (A0) ~{CSW} ~{CSR} ~{CSW2} ~{CSR2} ~{RES} ~{INT} A1}"
+	(label "{D[0..7] CD[0..7] MODE (A0) ~{CSW} ~{CSR} ~{CSW2} ~{CSR2} ~{RESET} ~{INT} A1}"
 		(at 120.65 16.51 0)
 		(effects
 			(font
@@ -34129,7 +34129,7 @@
 		)
 		(uuid "f2ba22dc-dd5e-4682-acbe-a095819b84ee")
 	)
-	(label "~{RES}"
+	(label "~{RESET}"
 		(at 168.91 33.02 180)
 		(effects
 			(font
@@ -41840,10 +41840,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7af3e648-8ae6-41b6-9592-b1abf08a7604")
 		(property "Reference" "J3"
-			(at 270.51 93.98 0)
+			(at 270.51 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -41854,6 +41853,7 @@
 		)
 		(property "Value" "Conn_02x04_Odd_Even"
 			(at 270.51 96.52 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
